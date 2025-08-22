@@ -1,0 +1,677 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumosia Beauty</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+    <div class="container">
+        <nav class="nav">
+            
+           <a href="index.html" class="logo" data-page="home">
+           <img src="assets/logo.jpg" alt="lumosia-beauty" style="height:50px;">
+           </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" data-page="home">Home</a></li>
+               <li class="dropdown">
+   <a href="#" data-page="makeup">Makeup</a>
+   <ul class="dropdown-menu">
+       <li><a href="#" data-page="face">Face</a></li>
+       <li><a href="#" data-page="eyes">Eyes</a></li>
+       <li><a href="#" data-page="lips">Lips</a></li>
+       <li><a href="#" data-page="nails">Nails</a></li>
+       <li><a href="#" data-page="tools">Tools & Brushes</a></li>                
+   </ul>
+</li>
+
+<li class="dropdown">
+    <a href="#" data-page="skincare">Skin Care</a>
+    <ul class="dropdown-menu">
+        <li><a href="#" data-page="cleansers">Cleansers</a></li>
+        <li><a href="#" data-page="toners">Toners</a></li>
+        <li><a href="#" data-page="moisturizers">Moisturizers</a></li>
+        <li><a href="#" data-page="serums">Serums & Oils</a></li>
+        <li><a href="#" data-page="masks">Face Masks</a></li>
+        <li><a href="#" data-page="sunscreens">Sunscreens</a></li>
+    </ul>
+</li>
+
+<li class="dropdown">
+    <a href="#" data-page="fragrances">Fragrances</a>
+    <ul class="dropdown-menu">
+        <li><a href="#" data-page="women-perfumes">Women’s Perfumes</a></li>
+        <li><a href="#" data-page="men-perfumes">Men’s Perfumes</a></li>
+        <li><a href="#" data-page="unisex-fragrances">Unisex Fragrances</a></li>
+        <li><a href="#" data-page="body-mists">Body Mists</a></li>                
+    </ul>
+</li>
+
+<li class="dropdown">
+    <a href="#" data-page="hair">Hair</a>
+    <ul class="dropdown-menu">
+        <li><a href="#" data-page="shampoos">Shampoos</a></li>
+        <li><a href="#" data-page="conditioners">Conditioners</a></li>
+        <li><a href="#" data-page="hair-oils">Hair Oils & Serums</a></li>
+        <li><a href="#" data-page="hair-masks">Hair Masks & Treatments</a></li>
+        <li><a href="#" data-page="styling">Styling Products</a></li>
+        <li><a href="#" data-page="hair-tools">Hair Tools</a></li>
+    </ul>
+</li>
+
+                
+                <li><a href="#" data-page="about">About</a></li>
+                <li><a href="#" data-page="contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <i class="fas fa-search nav-icon" id="searchIcon"></i>
+                <i class="fas fa-heart nav-icon" id="wishlistIcon"></i>
+                <i class="fas fa-user nav-icon" id="userIcon"></i>
+                <div class="nav-icon" id="cartIcon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </div>
+</header>
+
+
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-container">
+            <div class="search-box">
+                <h3>What are you looking for?</h3>
+                <input type="text" class="search-input" placeholder="Search products, brands, categories..." id="searchInput">
+                <div class="search-suggestions" id="searchSuggestions"></div>
+            </div>
+        </div>
+        <i class="fas fa-times search-close" id="searchClose"></i>
+    </div>
+
+    <!-- Home Page -->
+    <div class="page-content active" id="homePage">
+    
+        <section class="hero">
+            <img src="assets/herosection.jpg" alt="Professional beauty portrait of a woman with flawless makeup, bronze tones, hands framing face, pink and nude color palette background" class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="floating-elements">
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">New Brand Alert</div>
+                <div class="hero-title">KYLIE SKIN</div>
+                <div class="hero-subtitle">BY KYLIE JENNER</div>
+                <div class="hero-brand">Premium Beauty Collection</div>
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary" data-page="products">Shop Now</a>
+                    <a href="#" class="btn btn-secondary" data-page="about">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Seller Section -->
+        <section class="section animate-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Best Sellers</h2>
+                    <p class="section-subtitle">Discover our most loved products that beauty enthusiasts can't get enough of</p>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card" data-product="1">
+                        <div class="product-badge">Best Seller</div>
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/67f018a6-0397-4fba-a9cc-da78c359d84a.png" alt="Luxurious blue and white serum bottle with dropper, minimalist packaging design on clean white background">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">The Big Silk Serum & Primer</div>
+                        <div class="product-description">Glossier Olivia Rodrigo</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                        </div>
+                        <div class="product-price">$65</div>
+                    </div>
+                    <div class="product-card" data-product="2">
+                        <div class="product-badge">Hot</div>
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/03573cf4-d0d2-40ea-be31-53f2ffe0e85d.png" alt="Elegant brown glass dropper bottles with red liquid serum, premium skincare packaging with gold accents">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Scalp & Prep Detox</div>
+                        <div class="product-description">Sunday Edit Clear Hair Scalp</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="far fa-star star"></i>
+                        </div>
+                        <div class="product-price">$42</div>
+                    </div>
+                    <div class="product-card" data-product="3">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/81c990ff-c8b7-4296-8ae6-a6bc73d516d8.png" alt="Round black compact with gold lettering, luxury makeup compact with mirror, sophisticated black and gold design">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Translucent Setting Powder</div>
+                        <div class="product-description">Laura Mercier</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                        </div>
+                        <div class="product-price">$39</div>
+                    </div>
+                    <div class="product-card" data-product="4">
+                        <div class="product-badge">New</div>
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3728e40d-8d05-46f0-bd26-f00e10fb2f30.png" alt="Black eyeshadow palette with multiple warm brown and bronze shades, professional makeup palette with mirror">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Artist Color Cream Palette</div>
+                        <div class="product-description">Make Up For Ever</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="far fa-star star"></i>
+                        </div>
+                        <div class="product-price">$59</div>
+                    </div>
+                      <div class="product-card" data-product="4">
+                        <div class="product-badge">New</div>
+                        <div class="product-image">
+                            <img src="https://www.globalcosmeticsnews.com/wp-content/uploads/2020/09/Summer-Fridays-767x640.jpg" alt="Black eyeshadow palette with multiple warm brown and bronze shades, professional makeup palette with mirror">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Artist Color Cream Palette</div>
+                        <div class="product-description">Make Up For Ever</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="far fa-star star"></i>
+                        </div>
+                        <div class="product-price">$59</div>
+                    </div>
+                      <div class="product-card" data-product="4">
+                        <div class="product-badge">New</div>
+                        <div class="product-image">
+                            <img src="https://wwd.com/wp-content/uploads/2024/05/best-tiktok-beauty-products-elf-halo-glow.jpg?w=1000" alt="Black eyeshadow palette with multiple warm brown and bronze shades, professional makeup palette with mirror">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Artist Color Cream Palette</div>
+                        <div class="product-description">Make Up For Ever</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="far fa-star star"></i>
+                        </div>
+                        <div class="product-price">$59</div>
+                    </div>  
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Section -->
+        <section class="promo-section animate-on-scroll">
+            <div class="container">
+                <div class="promo-grid">
+                    <div class="promo-content">
+                        <h2 class="promo-title">Free Kylie Hydrating Lip Mask</h2>
+                        <p class="promo-text">FOR EVERY PURCHASE OVER $75 FROM KYLIE SKIN</p>
+                        <ul class="promo-features">
+                            <li>Deep hydration for 24 hours</li>
+                            <li>Plumps and softens lips</li>
+                            <li>Vegan & cruelty-free formula</li>
+                            <li>Limited time offer</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary">I Want It</a>
+                    </div>
+                    <div class="promo-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/18257a6e-9145-400c-8e83-d3c0b8073b21.png" alt="Pink skincare products collection including tubes, bottles and containers with Kylie branding, soft pink aesthetic with clean white background">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Back in Stock Section -->
+        <section class="back-in-stock animate-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Back in Stock</h2>
+                    <p class="section-subtitle">Your favorite products are finally back! Don't miss out this time</p>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card" data-product="5">
+                        <div class="product-badge">Back</div>
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0d2cba0e-248d-4245-81fb-d6c9c11b6beb.png" alt="Rose gold circular makeup compact with embossed pattern, luxury powder compact with sophisticated metallic finish">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Airbrush Flawless Finish</div>
+                        <div class="product-description">Charlotte Tilbury</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                        </div>
+                        <div class="product-price">$49</div>
+                    </div>
+                    <div class="product-card" data-product="6">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8f721339-e550-434d-9247-e7d022317322.png" alt="Multiple nude and brown lipstick bullets arranged artistically, various skin tone shades from light to deep, luxury cosmetics">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Pillow Talk Lipstick Collection</div>
+                        <div class="product-description">Charlotte Tilbury</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="far fa-star star"></i>
+                        </div>
+                        <div class="product-price">$34</div>
+                    </div>
+                    <div class="product-card" data-product="7">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2ab95e8a-82bc-4745-b379-c029f2850d9e.png" alt="Red liquid lipstick tube with black cap, glossy finish lipstick product with modern sleek packaging design">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Powermatte Lip Pigment</div>
+                        <div class="product-description">Nars</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                        </div>
+                        <div class="product-price">$26</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New for Man Section -->
+        <section class="new-for-man animate-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">New for Men</h2>
+                    <p class="section-subtitle">Discover our premium men's grooming collection for the modern gentleman</p>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card" data-product="8">
+                        <div class="product-badge">New</div>
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f282eebb-2191-4c63-9278-691561a0deae.png" alt="Silver metallic jar with black lid, mens skincare product with modern minimalist design and premium finish">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Ultimate Lifting Eye Cream</div>
+                        <div class="product-description">Kiehl's Since 1851</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="far fa-star star"></i>
+                        </div>
+                        <div class="product-price">$52</div>
+                    </div>
+                    <div class="product-card" data-product="9">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/26594395-b03b-41f2-990e-4267efdce2bc.png" alt="Rose gold tube with black cap, luxury mens grooming product with sleek metallic finish and modern design">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Multi-Tasking Face Moisturizer</div>
+                        <div class="product-description">Glossier</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                        </div>
+                        <div class="product-price">$35</div>
+                    </div>
+                    <div class="product-card" data-product="10">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8a6e62ac-746d-477f-a51e-8338f5755695.png" alt="Green glass bottle with black pump dispenser, natural mens skincare product with clean minimalist branding">
+                            <div class="product-overlay">
+                                <div class="product-actions">
+                                    <button class="action-btn" title="Quick View"><i class="fas fa-eye"></i></button>
+                                    <button class="action-btn" title="Add to Wishlist"><i class="fas fa-heart"></i></button>
+                                    <button class="action-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="product-name">Tea Tree Face Wash</div>
+                        <div class="product-description">The Body Shop</div>
+                        <div class="product-rating">
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="fas fa-star star"></i>
+                            <i class="far fa-star star"></i>
+                        </div>
+                        <div class="product-price">$18</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter animate-on-scroll">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2 class="newsletter-title">Stay in the Loop</h2>
+                    <p class="newsletter-text">Get the latest beauty tips, exclusive offers, and be the first to know about new product launches</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div class="page-content" id="aboutPage">
+        <div class="page-header">
+            <div class="container">
+                <h1 class="page-title">About The Drawer</h1>
+                <p class="page-subtitle">Redefining Beauty, One Product at a Time</p>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container">
+                <div class="promo-grid">
+                    <div class="promo-content">
+                        <h2 class="promo-title" style="color: var(--dark-color);">Our Story</h2>
+                        <p class="promo-text" style="color: #666;">Founded in 2020, The Drawer began as a passion project to make premium beauty accessible to everyone. We believe that beauty is not just about looking good – it's about feeling confident, expressing yourself, and embracing your unique style.</p>
+                        <ul class="promo-features" style="color: #666;">
+                            <li>Curated selection of premium brands</li>
+                            <li>Cruelty-free and sustainable products</li>
+                            <li>Expert beauty consultations</li>
+                            <li>Community-driven approach</li>
+                        </ul>
+                    </div>
+                    <div class="promo-image">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2942beaa-3eee-4d49-95de-6bbcee3c0527.png" alt="Modern beauty store interior with elegant displays, soft lighting, and luxurious cosmetic products arranged on marble shelves">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" style="background: var(--light-color);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Values</h2>
+                </div>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/22a31dbe-2128-472b-a0ae-ce1cb8dda8cf.png" alt="Hands holding cruelty-free cosmetic products with nature-inspired packaging, showcasing ethical beauty practices">
+                        </div>
+                        <div class="product-name">Sustainability</div>
+                        <div class="product-description">We're committed to eco-friendly practices and sustainable packaging</div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/abfa2129-b043-4f33-80c3-819286db4599.png" alt="Diverse group of people with different skin tones testing makeup products, representing inclusivity in beauty">
+                        </div>
+                        <div class="product-name">Inclusivity</div>
+                        <div class="product-description">Beauty has no boundaries - we celebrate diversity in all its forms</div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bb49d5f5-24b3-4e74-8834-71c06595df33.png" alt="Laboratory setting with scientists testing cosmetic formulations, ensuring quality and safety standards">
+                        </div>
+                        <div class="product-name">Quality</div>
+                        <div class="product-description">Every product is carefully tested and approved by beauty experts</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div class="page-content" id="contactPage">
+        <div class="page-header">
+            <div class="container">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">We'd Love to Hear From You</p>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container">
+                <div class="promo-grid">
+                    <div class="promo-content">
+                        <h2 class="promo-title" style="color: var(--dark-color);">Get in Touch</h2>
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="your.email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <select>
+                                <option>General Inquiry</option>
+                                <option>Product Question</option>
+                                <option>Order Support</option>
+                                <option>Partnership</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="5" placeholder="Tell us how we can help you..."></textarea>
+                        </div>
+                        <button class="btn btn-primary">Send Message</button>
+                    </div>
+                    <div class="promo-image">
+                        <div style="background: var(--light-color); padding: 40px; border-radius: 20px;">
+                            <h3 style="margin-bottom: 20px; color: var(--dark-color);">Contact Information</h3>
+                            <div style="margin-bottom: 20px;">
+                                <i class="fas fa-map-marker-alt" style="color: var(--primary-color); margin-right: 10px;"></i>
+                                <span>123 Beauty Street, Fashion District, NY 10001</span>
+                            </div>
+                            <div style="margin-bottom: 20px;">
+                                <i class="fas fa-phone" style="color: var(--primary-color); margin-right: 10px;"></i>
+                                <span>+1 (555) 123-4567</span>
+                            </div>
+                            <div style="margin-bottom: 20px;">
+                                <i class="fas fa-envelope" style="color: var(--primary-color); margin-right: 10px;"></i>
+                                <span>hello@thedrawer.com</span>
+                            </div>
+                            <div style="margin-bottom: 30px;">
+                                <i class="fas fa-clock" style="color: var(--primary-color); margin-right: 10px;"></i>
+                                <span>Mon-Sat: 9AM-8PM, Sun: 11AM-6PM</span>
+                            </div>
+                            <h4 style="margin-bottom: 15px; color: var(--dark-color);">Follow Us</h4>
+                            <div class="social-icons">
+                                <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                                <div class="social-icon"><i class="fab fa-facebook"></i></div>
+                                <div class="social-icon"><i class="fab fa-twitter"></i></div>
+                                <div class="social-icon"><i class="fab fa-tiktok"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Product Details</h2>
+                <span class="close" id="modalClose">&times;</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Product details here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo"><a href="index.html" class="logo" data-page="home">
+           <img src="assets/logo.jpg" alt="lumosia-beauty" style="height:50px;">
+           </a></div>
+                    <p class="footer-description">Your premier destination for luxury beauty and cosmetics. We curate the finest products from top brands worldwide to help you express your unique beauty.</p>
+                    <div class="social-icons">
+                        <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                        <div class="social-icon"><i class="fab fa-facebook"></i></div>
+                        <div class="social-icon"><i class="fab fa-twitter"></i></div>
+                        <div class="social-icon"><i class="fab fa-youtube"></i></div>
+                        <div class="social-icon"><i class="fab fa-tiktok"></i></div>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" data-page="about"><i class="fas fa-chevron-right"></i>About Us</a></li>
+                        <li><a href="#" data-page="contact"><i class="fas fa-chevron-right"></i>Contact</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Size Guide</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Track Order</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#" data-page="skincare"><i class="fas fa-chevron-right"></i>Makeup</a></li>
+                        <li><a href="#" data-page="makeup"><i class="fas fa-chevron-right"></i>Skincare</a></li>
+                        <li><a href="#" data-page="hair"><i class="fas fa-chevron-right"></i>Fragrances</a></li>
+                        <li><a href="#" data-page="body"><i class="fas fa-chevron-right"></i>Hair</a></li>
+                        <li><a href="#" data-page="new"><i class="fas fa-chevron-right"></i>About</a></li>
+                         <li><a href="#" data-page="new"><i class="fas fa-chevron-right"></i>Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-phone"></i>Call: (555) 123-4567</a></li>
+                        <li><a href="#"><i class="fas fa-envelope"></i>Email Support</a></li>
+                        <li><a href="#"><i class="fas fa-comments"></i>Live Chat</a></li>
+                        <li><a href="#"><i class="fas fa-question-circle"></i>FAQ</a></li>
+                        <li><a href="#"><i class="fas fa-shipping-fast"></i>Shipping Info</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 lumosia-beauty. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    
+ 
+
+</body>
+</html>
+
